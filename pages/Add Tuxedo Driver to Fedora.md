@@ -1,3 +1,5 @@
+public:: true
+
 - Tuxedo Control Center is a tool and a driver to manage hardware like adjusting fan speed manually and automatically, or changing the color of your keyboard RGB in a Tuxedo Laptop. Well I just found out that I'm using a tuxedo laptop, and when I bought it, it uses Windows and have the driver installed by default, but I already change my mind and decided to use Linux, after I boot linux, I need to install the driver manually. Here's how you can do it.
 -
 - **Add tuxedo repository.**

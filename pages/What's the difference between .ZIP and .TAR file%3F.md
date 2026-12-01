@@ -1,0 +1,11 @@
+- You might have already seen a file with suffix `.zip` or `.tar` what kind of files are those? Why do we need to do that?
+- First let's talk about the similarities between the two, both are used to combine multiple files into a single file, so it becomes easier to distribute usually over the wire. You see we can't really transfer, download/upload a directory, if we want to send multiple files we need to first combine them into one. Actually `multipart/form-data` allows the client to send multiple files. But server to client can't do that.
+- To work around this problem, we use `tar` and  `zip`. The main difference between the two is that `tar` will only put the files together as a single file with extension `.tar`, while `.zip` don't stop to that but also compress them. That's why `zip` file have a lower size than the original files combined while `tar` will probably have more size.
+-
+-
+-
+-
+- #compression #comparison
+-
+-
+-
