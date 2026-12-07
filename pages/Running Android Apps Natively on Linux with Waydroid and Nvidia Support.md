@@ -1,0 +1,17 @@
+- > CURRENTLY DOESN'T WORK!!!! DO NOT WASTE YOUR TIME READING THESE! I WARNED YOU!
+-
+- The reason why Linux is the best Operating System to run Android even better than Windows is because Android itself is built on top of Linux. On Windows, we usually rely on an emulator like Bluestack, LDPlayer, etc, to run Android apps, slightly have ads but they work. On Linux, we have `waydroid`, this one is way way better than anything that Windows Android emulator has.
+- First, it's not an emulator, that's right, it runs directly on your machine, you can imagine how fast that'd be with minimal emulation layer.
+- Second, it's fully open source, there is no ads bro.
+-
+- Of course there are a few things it can't do, or needs a workaround, for example it doesn't support zoom in/zoom out at the time of writing, doesn't have built in recording/screenshot tool like bluestack, and more, and of course you can write or make a simple tool to do all that.
+- But the real dealbreaker for me is that it doesn't support Nvidia GPU for some reasons, yeah.. Luckily it's open source, means you can fork it, modify, and share to the community. That's the good thing about being an open source, and there is actually a community built of `waydroid` that supports `nvidia`. This is where things get interesting.
+-
+- That is why I want to share you about this, The project hosted in https://github.com/Shiro836/waydroid-nvidia
+-
+- Okay it doesn't work on my setup. After I tried it, there are some people who can get it work though.
+-
+-
+-
+-
+- #emulator #android #linux #fedora #unfinished

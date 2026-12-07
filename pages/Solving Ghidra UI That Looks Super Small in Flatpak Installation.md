@@ -1,0 +1,12 @@
+- TODO: Write introductory here, i'll do it later.
+-
+- Use this variable: `GHIDRA_JAVA_OPTIONS=-Dsun.java2d.uiScale=2`.
+-
+- There is another problem, it won't accept a fraction number like `1.25` or `1.5`, so you'll end up with either too small or too big. For me, I ended up with scale equal to 1 that is the default, but I set the font to be bigger, this will make the fonts bigger but the icons stay small:
+-
+- `GHIDRA_JAVA_OPTIONS="-Dsun.java2d.uiScale=1 -Dfont.size.override=20"`. Do not use quote (`"`) if you use flatseal.
+-
+-
+-
+- #flatpak #gui #app #reverseengineering
+-
